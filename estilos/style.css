@@ -1,0 +1,227 @@
+*{box-sizing:border-box;
+
+}
+
+
+
+
+body {
+    background-color: #181818;
+    background-image: url("../imagens/fundoguitarra.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+p{
+
+    font-size: 18px;
+}
+
+.apresentação{
+    background-color: black;
+    background-image:url("../imagens/fundoguitarra.png");
+    color: white       ;
+    text-align:    center;
+    margin:20px; 
+    padding:20px; 
+    border:2px solid green;
+    border-radius:15px;
+    max-width:600px;
+    margin:20px auto ;
+
+}
+
+label[for="nome"],
+label[for="email"]  {
+ display: inline-block;
+ width: 140px;
+
+}
+
+button{
+
+    background-color:green ;
+    color: white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 24px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 16px;
+}
+
+*{box-sizing:border-box;
+
+}
+
+
+h1 {
+
+    color:white;
+    text-align: center;
+}
+
+body {
+    background-color: #181818;
+    background-image: url("../imagens/fundoguitarra.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+p{
+
+    font-size: 18px;
+}
+
+.apresentação{
+    background-color: black;
+    background-image:url("../imagens/fundoguitarra.png");
+    color: white       ;
+    text-align:    center;
+    margin:20px; 
+    padding:20px; 
+    border:2px solid green;
+    border-radius:15px;
+    max-width:600px;
+    margin:20px auto ;
+
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 10px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+
+button{
+
+    background-color:green ;
+    color: white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 24px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 16px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 12px;
+        padding: 16px;
+    }
+}
+
+.container img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 24px auto;
+}
+
+a {
+    color: #66ff99;
+}
+
+a:hover {
+    color: white;
+}
+
+
+.menu  {
+
+background-color: #222;
+padding: 15px;
+
+}
+
+.menu a {
+color: white;
+text-decoration: none;      
+padding: 10px;
+
+}
+
+.menu a:hover {
+
+    background-color: green;
+}
+
+.menu a.active {
+    background-color: darkgreen;
+    font-weight: bold;
+}
+
+.foto-professor {
+
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    display: block;
+    margin: 24px;
+
+
+} 
+
+.botao-contato {
+    display: inline-block;
+    background: green;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.botao-contato:hover {
+    background: darkgreen;
+    color: white;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contato - Aulas de Guitarra </title>
+<link rel="stylesheet" href="estilos/style.css">
+</head>
+
+
+
+<body>
+
+    
+<nav class="menu"   >
+<a href="index.html">Início</a>
+<a href="aulas.html">Aulas</a>
+<a class="active" href="form.html"> Contato</a>
+<a href="about.html">Sobre</a>
+</nav>
+
+<div class="container">
+ <h1> Ente em Contato para Estudar Guitarra ou Violão </h1>
+
+    
+    <form action="formAction.html" method="get">
+
+<label for="nome"> Nome do Aluno</label>
+<input type="text"  
+id="nome"
+name="nome"
+required 
+minlength="2"
+maxlength="80"
+pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+"
+title="Digite um nome Válido"
+
+>
+
+
+
+
+
+<br><br>
+
+
+
+
+<p> Qual instrumento você gostaria de Aprender </p>
+
+<label>
+
+<input type="radio"  name="instrumento"  value="guitarra" required>  Guitarra 
+
+</label>
+
+<label>
+    <input type="radio"  name="instrumento"  value="violao" required> Violao  </label>
+
+<div class="botoes">
+
+    <button type="submit"> Enviar</button>
+    <button type="reset">Reset</button>
+
+
+</div>
+
+</form>
+
+
+</div>
+
+</body>
+</html>
